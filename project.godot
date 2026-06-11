@@ -1,0 +1,22 @@
+; Engine configuration file.
+; It's managed by the Godot engine, but you can edit it manually.
+
+[application]
+config/name="Crowded"
+config/description="A mobile game about navigating crowded spaces"
+run/main_scene="res://scenes/main.tscn"
+config/version="0.1.0"
+config/features=PackedStringArray("4.6")
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+[display]
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/size/mode=2
+window/handheld/orientation=1
+
+[input_devices]
+pointing/ios/touch=true

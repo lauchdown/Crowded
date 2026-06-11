@@ -1,0 +1,9 @@
+# Crowded - Godot 4.6 Project
+.godot/
+*.import
+.mono/
+export/
+android/
+*.apk
+*.aab
+*.keystore
